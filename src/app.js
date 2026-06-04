@@ -10,7 +10,7 @@ function greet(name) {
 }
 
 function welcome(name) {
-  return `Hello, ${name}!`;
+  return `Welcome back, ${name}!`;
 }
 
 main();
