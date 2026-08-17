@@ -1,7 +1,7 @@
 // Edit this file during exercises.
 
 function main() {
-  console.log("App is up! Ready.");
+  console.log("App is up! Ready!!");
 }
 
 function greet(name) {
