@@ -4,7 +4,7 @@ function formatPrice(amount) {
   return `$${amount.toFixed(2)}`;
 }
 
-function calculateTax(subtotal, rate = 0.08) {
+function calculateTax(subtotal, rate = 0.09) {
   return subtotal * rate;
 }
 
