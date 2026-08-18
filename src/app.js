@@ -5,7 +5,9 @@ function main() {
 }
 
 function greet(name) {
-  // TODO: exercise 2 — branching
+  if (!name) {
+    return "Hey there, hungry?";
+  }
   return `Hey ${name}, hungry?`;
 }
 
